@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Naveen Dhananjaya. Test before you ship. Networks, cloud, and DevOps.">
+  <img src="https://raw.githubusercontent.com/hlNaveen/hlNaveen/77c615dcb8ce1d2a0caa30387ed0d88061fe7247/assets/profile-hero.svg" width="100%" alt="Naveen Dhananjaya. Test before you ship. Networks, cloud, and DevOps.">
 </p>
 
 <p align="center">
