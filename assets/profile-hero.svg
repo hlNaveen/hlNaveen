@@ -1,21 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Naveen Dhananjaya</title><desc id="desc">DevOps and cloud portfolio with a connected network diagram.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="414" viewBox="0 0 1200 414" role="img" aria-labelledby="title desc">
+<title id="title">Naveen Dhananjaya. Test before you ship.</title><desc id="desc">A silver portfolio cover for networking, cloud, and DevOps.</desc>
 <defs>
-<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#12263a"/></linearGradient>
-<linearGradient id="line"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6284a4" stroke-opacity=".12"/></pattern>
-<clipPath id="frame"><rect x="1" y="1" width="1198" height="338" rx="24"/></clipPath>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e8ebf2"/></linearGradient>
+<linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#fff"/><stop offset=".26" stop-color="#e0e5ef"/><stop offset=".49" stop-color="#f7f8fb"/><stop offset=".78" stop-color="#b7bfcd"/><stop offset="1" stop-color="#f6f8fc"/></linearGradient>
+<linearGradient id="rim" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#aeb9cc"/><stop offset="1" stop-color="#68758b"/></linearGradient>
+<linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#e9edf8"/><stop offset=".46" stop-color="#f8f9fd"/><stop offset="1" stop-color="#b4c0d4"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#a9bcf0" stop-opacity=".4"/><stop offset="1" stop-color="#b8c8f6" stop-opacity="0"/></radialGradient>
+<filter id="blur" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="18"/></filter>
+<clipPath id="card"><rect width="1200" height="414" rx="26"/></clipPath>
 </defs>
-<rect x="1" y="1" width="1198" height="338" rx="24" fill="url(#bg)" stroke="#29425a" stroke-width="2"/>
-<g clip-path="url(#frame)"><rect x="724" width="476" height="340" fill="url(#grid)"/><path d="M62 49h78" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></g>
-<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<text x="62" y="91" fill="#7dd3fc" font-size="19" font-weight="700" letter-spacing="4">ENGINEERING PORTFOLIO</text>
-<text x="60" y="167" fill="#f3f8ff" font-size="61" font-weight="750" letter-spacing="-2">Naveen Dhananjaya</text>
-<text x="62" y="222" fill="#d1e5f7" font-size="27" font-weight="600">Networks · Cloud · DevOps</text>
-<text x="62" y="279" fill="#a8bfd4" font-size="21">Networking tools, container workflows, and CI testing</text>
+<g clip-path="url(#card)">
+<rect width="1200" height="414" fill="url(#bg)"/>
+<ellipse cx="949" cy="206" rx="282" ry="221" fill="url(#halo)"/>
+<ellipse cx="942" cy="341" rx="175" ry="27" fill="#526681" opacity=".28" filter="url(#blur)"/>
+<g transform="translate(936 202) rotate(-16) skewX(12)">
+<rect x="-113" y="-75" width="226" height="208" rx="46" fill="#9ca9be" stroke="#73839d" stroke-width="1.5"/>
+<rect x="-113" y="-93" width="226" height="208" rx="46" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+<rect x="-113" y="-114" width="226" height="208" rx="46" fill="url(#metal)" stroke="url(#rim)" stroke-width="2"/>
+<rect x="-106" y="-108" width="212" height="194" rx="40" fill="url(#face)" stroke="#fff" stroke-opacity=".78"/>
+<path d="M-40 -10H40M-31 2H31" stroke="#687b9b" stroke-opacity=".32" stroke-width="1"/>
+<circle cx="0" cy="-4" r="41" fill="#edf0f9" fill-opacity=".72" stroke="#fff" stroke-width="2"/>
+<path d="M-13 -2l9 9 18-20" fill="none" stroke="#2156ad" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g fill="none" stroke="url(#line)" stroke-width="2.5" opacity=".85"><path d="M831 101L961 169 1082 92M961 169L1082 246M961 169L831 242"/><path d="M831 101V242M1082 92V246" stroke-dasharray="5 10" opacity=".38"/></g>
-<g fill="#10273c" stroke="#38bdf8" stroke-width="2"><circle cx="831" cy="101" r="28"/><circle cx="831" cy="242" r="28"/><circle cx="1082" cy="92" r="28"/><circle cx="1082" cy="246" r="28"/></g>
-<circle cx="961" cy="169" r="43" fill="#11364b" stroke="#5eead4" stroke-width="3"/><circle cx="961" cy="169" r="33" fill="none" stroke="#5eead4" stroke-opacity=".35"/>
-<g fill="none" stroke="#bbf7ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M950 169l8 8 15-17M821 96l6 5-6 5m10 3h9M822 234h18v15h-18zM1073 93h18m-12-6 6 6-6 6M1073 246l6 6 12-13"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,system-ui,sans-serif">
+<text x="73" y="89" fill="#3c4a62" font-size="20" font-weight="700" letter-spacing="3.6">NAVEEN DHANANJAYA</text>
+<text x="68" y="182" fill="#10131a" font-size="73" font-weight="750" letter-spacing="-4">Test before</text>
+<text x="68" y="254" fill="#10131a" font-size="73" font-weight="750" letter-spacing="-4">you ship.</text>
+<text x="74" y="329" fill="#3c4a62" font-size="24" font-weight="550">Networks, cloud, and DevOps</text>
+</g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="412.5" rx="25" fill="none" stroke="#c5cbd7" stroke-width="1.5"/>
 </svg>
