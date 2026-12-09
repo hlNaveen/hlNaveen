@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Naveen Dhananjaya</title><desc id="desc">DevOps and cloud portfolio with a connected network diagram.</desc>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#12263a"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6284a4" stroke-opacity=".12"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="1198" height="338" rx="24"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1198" height="338" rx="24" fill="url(#bg)" stroke="#29425a" stroke-width="2"/>
+<g clip-path="url(#frame)"><rect x="724" width="476" height="340" fill="url(#grid)"/><path d="M62 49h78" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="62" y="91" fill="#7dd3fc" font-size="19" font-weight="700" letter-spacing="4">ENGINEERING PORTFOLIO</text>
+<text x="60" y="167" fill="#f3f8ff" font-size="61" font-weight="750" letter-spacing="-2">Naveen Dhananjaya</text>
+<text x="62" y="222" fill="#d1e5f7" font-size="27" font-weight="600">Networks · Cloud · DevOps</text>
+<text x="62" y="279" fill="#a8bfd4" font-size="21">Networking tools, container workflows, and CI testing</text>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2.5" opacity=".85"><path d="M831 101L961 169 1082 92M961 169L1082 246M961 169L831 242"/><path d="M831 101V242M1082 92V246" stroke-dasharray="5 10" opacity=".38"/></g>
+<g fill="#10273c" stroke="#38bdf8" stroke-width="2"><circle cx="831" cy="101" r="28"/><circle cx="831" cy="242" r="28"/><circle cx="1082" cy="92" r="28"/><circle cx="1082" cy="246" r="28"/></g>
+<circle cx="961" cy="169" r="43" fill="#11364b" stroke="#5eead4" stroke-width="3"/><circle cx="961" cy="169" r="33" fill="none" stroke="#5eead4" stroke-opacity=".35"/>
+<g fill="none" stroke="#bbf7ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M950 169l8 8 15-17M821 96l6 5-6 5m10 3h9M822 234h18v15h-18zM1073 93h18m-12-6 6 6-6 6M1073 246l6 6 12-13"/></g>
+</svg>
