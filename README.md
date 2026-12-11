@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Computer Networks graduate building networking tools and testing how software behaves before it ships.
+  I build networking tools and test how software behaves before it ships.
 </p>
 
 <p align="center">
@@ -16,6 +16,12 @@
 
 ## Selected work
 
+### PR Watch
+
+A Python CLI that checks public pull requests without a token or third-party dependencies. It never writes to repositories.
+
+[View the project ↗](https://github.com/hlNaveen/pr-watch) &nbsp;·&nbsp; [Passing GitHub Actions run ↗](https://github.com/hlNaveen/pr-watch/actions/runs/48233743388)
+
 ### CI that catches a regression
 
 A private Python lab with two GitHub Actions runs: the healthy response passed, and an intentionally degraded response failed the smoke test. No production deployment was involved.
@@ -24,9 +30,9 @@ A private Python lab with two GitHub Actions runs: the healthy response passed, 
 
 ### Keeping Docker documentation accurate
 
-Two submitted fixes: which Docker Engine release fixed the inline-cache crash, and when Linux gained support for the Docker Desktop VMM setting.
+Docker merged my correction to the Linux availability of the Docker Desktop VMM setting. A separate Docker Engine release-notes clarification is awaiting review.
 
-[Engine release notes ↗](https://github.com/docker/docs/pull/26930) &nbsp;·&nbsp; [Desktop settings ↗](https://github.com/docker/docs/pull/26931)
+[Merged Desktop settings fix ↗](https://github.com/docker/docs/pull/26931) &nbsp;·&nbsp; [Engine release notes PR ↗](https://github.com/docker/docs/pull/26930)
 
 ### NetMans
 
